@@ -1,0 +1,13 @@
+fastapi==0.95.2
+uvicorn==0.22.0
+SQLAlchemy==1.4.49
+psycopg2-binary==2.9.7
+pydantic==1.10.13
+python-dotenv==0.21.1
+alembic==1.11.1
+python-multipart==0.0.6
+passlib==1.7.4
+bcrypt==3.2.2
+python-jose==3.3.0
+typing-extensions==4.7.1
+email-validator
